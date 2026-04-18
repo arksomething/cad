@@ -1,0 +1,11 @@
+{
+  "name": "agent-cad-workspace",
+  "private": true,
+  "scripts": {
+    "dev": "python3 scripts/dev.py",
+    "dev:backend": "uv run agent-cad-api",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "install:all": "uv sync && npm --prefix frontend install",
+    "build": "npm --prefix frontend run build"
+  }
+}

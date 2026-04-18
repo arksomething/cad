@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.pytest_cache/
+
+frontend/node_modules/
+frontend/dist/
+node_modules/
+
+backend/generated/model.glb
+backend/generated/model.stl
+backend/generated/model.next.glb
+backend/generated/model.next.stl
